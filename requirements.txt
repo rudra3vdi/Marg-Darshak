@@ -1,0 +1,5 @@
+# Laptop (object detection + voice guidance): ProjectCode(Laptop).py
+# Install with:  pip install -r requirements.txt
+opencv-python
+ultralytics
+pyttsx3

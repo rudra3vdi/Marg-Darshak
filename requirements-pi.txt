@@ -1,0 +1,7 @@
+# Raspberry Pi (camera streaming): ProjectCode(RaspberryPi).py
+# picamera2 should come from the OS packages, not pip:
+#   sudo apt install -y python3-picamera2 python3-opencv python3-flask
+# If you use a virtualenv on the Pi, create it with --system-site-packages
+# so it can see picamera2, then:  pip install -r requirements-pi.txt
+flask
+opencv-python-headless

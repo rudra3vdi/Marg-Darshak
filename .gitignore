@@ -1,3 +1,10 @@
 .vs
 .vscode
 .env
+__pycache__/
+*.pyc
+venv/
+.venv/
+# YOLO weights are downloaded automatically on first run
+*.pt
+runs/
